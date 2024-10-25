@@ -29,4 +29,21 @@
 	});
 
 
+
 })(jQuery);
+if (jQuery(".slider-active-wrap").length > 0) {
+	let sliderActive1 = '.slider-active-wrap';
+	let sliderInit1 = new Swiper(sliderActive1, {
+		slidesPerView: 1,
+		loop: true,
+		effect: 'fade',
+		autoplay: {
+			delay: 5000,
+		},
+		navigation: {
+			nextEl: '.swiper-button-next',
+			prevEl: '.swiper-button-prev',
+		},
+		a11y: false,
+	});
+}

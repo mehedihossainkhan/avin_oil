@@ -1,5 +1,6 @@
 sass --watch C:\xampp\htdocs\html-project\bootstrap-starter-pack\assets\scss\main.scss:C:\xampp\htdocs\html-project\bootstrap-starter-pack\assets\css\main.css
 
+sass --watch  C:\laragon\www\avin_oil\assets\scss\main.scss:C:\laragon\www\avin_oil\assets\css\main.css
 sass --watch /Users/ashrafuloli/www/bootstrap-starter-pack/assets/scss/main.scss:/Users/ashrafuloli/www/bootstrap-starter-pack/assets/css/main.css
 
 // if minify css
